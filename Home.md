@@ -1,8 +1,8 @@
 # Tus Recetas
 ## Descripción.
-"Tus Recetas" es un aplicativo móvil para el sistema operativo Android que va enfocado a la publicación de tus recetas de cocina, que te permite compartirlas con los demás usuarios de esta plataforma, donde podrás administrar todas tus recetas  publicadas, y además poder guardar tus recetas favoritas para que las puedas tener de manera más rápida a cualquier hora. Este aplicativo móvil cuenta con un inicio de sesión, en la que previamente te debes registrar en el sistema para poder gozar de todas estas funciones antes mencionadas.
+"Tus Recetas" es un aplicativo Web, que va enfocado a la publicación de tus recetas de cocina, que te permite compartirlas con los demás usuarios de esta plataforma.
 ## Perspectiva del producto.
-El proyecto que se está presentando será un aplicativo móvil únicamente para el S.O Android, que te permitirá poder crear tu cuenta, todo esto previamente a tu registro, para que se pueda acceder a las demás funciones. Luego del previo acceso el sistema te permite poder acceder a otras recetas publicadas,  también almacenarlas como favoritas, y el poder publicar y administrar tus propias recetas, como el crear, leer, modificar y eliminar.
+El proyecto que se está presentando será un aplicativo Web, que te permitirá publicar y administrar tus propias recetas, como el crear, leer, modificar y eliminar.
 ## Caso de uso
 _Administrar recetas_
 ### Descripción del caso de uso
